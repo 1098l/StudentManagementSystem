@@ -4,7 +4,11 @@ import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
-
+/**
+ * Represents an address containing street number, street name, city, province nad postal code
+ *
+ * Postal codes are validated before being assigned and are stored in uppercase
+ */
 @Getter
 @Setter
 @ToString
@@ -17,7 +21,12 @@ public class Address {
     private Province province;
     private String postalCode;
 
-    // helper method to validate postal codes
+    /**
+     * Checks whether a postal code follows the Canadian postal code format.
+     *
+     * @param postalCode the postal code to validate.
+     * @return true if the postal code follows the required format, false otherwise.
+     */
     public static boolean isPostalCodeValid(String postalCode) {
 
         if (postalCode == null || postalCode.length() != 6) {
@@ -46,7 +55,13 @@ public class Address {
         }
     }
 
-    // custom setter for postal code
+    /**
+     * Sets the postal code if it follows the required Canadian format
+     * A valid postal code is converted to uppercase. If invalid,
+     * the postal code is set to null.
+     *
+     * @param postalCode the new postal code
+     */
     public void setPostalCode(String postalCode) {
 
         if (isPostalCodeValid(postalCode)) {
