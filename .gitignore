@@ -1,0 +1,17 @@
+
+# IntelliJ
+.idea/
+*.iml
+
+# maven build output
+target/
+
+# compile files
+*.class
+
+# directories
+out/
+
+# system files
+.DS_Store
+Thumbs.db
