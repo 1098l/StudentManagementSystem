@@ -1,5 +1,12 @@
 ## Student Management System
 
+
+# Diagram 
+    
+## Class Diagram
+
+![Student Management System UML Diagram](Diagram.png)
+
 # Project Overview
 
 Programming final project
