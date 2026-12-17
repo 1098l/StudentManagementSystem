@@ -1,49 +1,46 @@
-## Student Management System
+# Student Management System
 
-
-# Diagram 
-    
 ## Class Diagram
 
 ![Student Management System UML Diagram](Diagram.png)
 
-# Project Overview
+## Project Overview
 
-Programming final project
+This project is a Java written Student Management System developed for the Introduction to Programming final project
 
-The Student Management System is a Java application designed to manage students, departments, courses, assignments and grades.
+It allows users to manage students, departments, courses, assignments, and grades.
 
-# Technologies Used
+## Technologies Used
 
-- Java 
+- Java
 - Maven
 - Lombok
-- Junit 
-- Git and Github
-- Intellij
+- JUnit 5
+- Git and GitHub
+- IntelliJ IDEA
 
-# Main Components
+## Main Components
 
-The project has of the following classes:
+The project consists of the following classes:
 
-- Address
-- Department
-- Student
-- Assignment
-- Course
-- Util
+- Student: Stores student information and manages registration of courses.
+- Address: Stores student address information: city, province, postal code
+- Department: Academic department
+- Course: Manages courses, registered students, assignments, and grades.
+- Assignment: Stores assignment information, weights, and scores.
+- til: For utility methods.
 
-enums:
+## Enums
 
-- Province
-- Gender
+- Gender: Represents student gender.
+- Province: Represents provinces.
 
-# Testing
+## Testing
 
-unit testing is implemented
+The project includes JUnit 5 unit tests for the main classes and methods.x
 
-# Author
+## Author
 
 - Name: Gabriel
 - Course: Introduction to Programming
-- Project: Final Project
+- Final Project
