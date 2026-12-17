@@ -13,11 +13,11 @@ class AddressTest {
      */
     @Test
     void isPostalCodeValid_checksPostalCodeFormat() {
-        assertTrue(Adress.isPostalCodeValid("A1B2C3"));
-        assertTrue(Adress.isPostalCodeValid("a1b2c3"));
-        assertFalse(Adress.isPostalCodeValid("123456"));
-        assertFalse(Adress.isPostalCodeValid("INVALID"));
-        assertFalse(Adress.isPostalCodeValid(null));
+        assertTrue(Address.isPostalCodeValid("A1B2C3"));
+        assertTrue(Address.isPostalCodeValid("a1b2c3"));
+        assertFalse(Address.isPostalCodeValid("123456"));
+        assertFalse(Address.isPostalCodeValid("INVALID"));
+        assertFalse(Address.isPostalCodeValid(null));
     }
 
     /**
@@ -25,7 +25,7 @@ class AddressTest {
      */
     @Test
     void constructor_validAddress_createsAddress() {
-        Adress address = new Adress(
+        Address address = new Address(
                 123, "Main Street", "Montreal",
                 Province.QC, "a1b2c3");
 
@@ -41,7 +41,7 @@ class AddressTest {
      */
     @Test
     void constructor_invalidPostalCode_setsDefaultValues() {
-        Adress address = new Adress(
+        Address address = new Address(
                 123, "Main Street", "Montreal",
                 Province.QC, "INVALID");
 
@@ -57,11 +57,11 @@ class AddressTest {
      */
     @Test
     void setPostalCodeAndEquals_workCorrectly() {
-        Adress first = new Adress(
+        Address first = new Address(
                 123, "Main Street", "Montreal",
                 Province.QC, "A1B2C3");
 
-        Adress second = new Adress(
+        Address second = new Address(
                 123, "Main Street", "Montreal",
                 Province.QC, "A1B2C3");
 

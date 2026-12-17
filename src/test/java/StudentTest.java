@@ -12,8 +12,8 @@ class StudentTest {
     /**
      * Creates a sample address.
      */
-    private Adress createAddress() {
-        return new Adress(123, "Main Street", "Montreal", Province.QC, "A1B2C3");
+    private Address createAddress() {
+        return new Address(123, "Main Street", "Montreal", Province.QC, "A1B2C3");
     }
 
     /**

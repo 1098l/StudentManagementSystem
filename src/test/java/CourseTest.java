@@ -20,7 +20,7 @@ class CourseTest {
      * Creates a sample student.
      */
     private Student createStudent(Department department) {
-        Adress address = new Adress(
+        Address address = new Address(
                 123, "Main Street", "Montreal",
                 Province.QC, "A1B2C3"
         );
